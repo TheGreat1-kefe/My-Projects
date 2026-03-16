@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Simple Dashboard</title>
+    <style>
+        .dashboard{
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            grid-template-rows: 80px 1fr;
+            gap: 10px;
+            height: 100vh;
+        }
+        .header{
+            grid-column: 1/3;
+            background: lightblue;
+        }
+        .sidebar{
+            background: lightblue;
+        }
+        .content{
+            color: white;
+        }
+        .footer{
+            grid-column: 1/3;
+            background: lightblue;
+        }
+    </style>
+</head>D
+<body>
+    <div class="dashboard">
+        <div class="header">Header</div>
+        <div class="sidebar">Sidebar</div>
+        <div class="content">Main Content</div>
+        <div class="footer">Footer</div>
+    </div>
+</body>
+</html>

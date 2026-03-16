@@ -1,0 +1,11 @@
+#header{
+    color: blue;
+    text-align: center;
+}
+.table{
+    color: darkblue;
+}
+div{
+    background-color: brown;
+}
+*{margin: 0;}
