@@ -1,0 +1,71 @@
+export const menProducts = [
+  {
+    id: 1,
+    image: "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=400",
+    badge: "-$14",
+    name: "Men's gray, white, wine dress shirt",
+    rating: 5,
+    price: 49,
+    oldPrice: 60,
+  },
+  {
+    id: 2,
+    image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
+    badge: "HOT",
+    name: "Ulino white clean t-shirt",
+    rating: 4,
+    price: 49,
+    oldPrice: 60,
+  },
+  {
+    id: 3,
+    image: "https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=400",
+    badge: "NEW",
+    name: "Faded Blue Jean jacket",
+    rating: 3,
+    price: 49,
+  },
+  {
+    id: 4,
+    image: "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=400",
+    name: "Black cotton t-shirt",
+    rating: 4,
+    price: 49,
+  },
+];
+
+export const womenProducts = [
+  {
+    id: 5,
+    image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400",
+    badge: "NEW",
+    name: "Women's Yellow Jumper And Hoodie",
+    rating: 5,
+    price: 59,
+  },
+  {
+    id: 6,
+    image: "https://images.unsplash.com/photo-1495385794356-15371f348c31?w=400",
+    badge: "-$10",
+    name: "Blue Jumpsuit",
+    rating: 4,
+    price: 39,
+    oldPrice: 49,
+  },
+  {
+    id: 7,
+    image: "https://images.unsplash.com/photo-1551048632-24e444b48a3e?w=400",
+    name: "White sleeveless top and trousers",
+    rating: 4,
+    price: 65,
+  },
+  {
+    id: 8,
+    image: "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400",
+    badge: "HOT",
+    name: "White shoulder strap top",
+    rating: 5,
+    price: 55,
+    oldPrice: 70,
+  },
+];

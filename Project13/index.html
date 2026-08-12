@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Product Inventory</h1>
+    </header>
+
+    <div class="toolbar">
+        <input type="text" id="Name" placeholder="Product Name">
+        <input type="number" id="Price" placeholder="Price">
+        <input type="number" id="Qty" placeholder="Quantity">
+        <button id="addbtn">Add Product</button>
+    </div>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th id="th-name">Product Name</th>
+                    <th id="th-price">Product Price</th>
+                    <th id="th-Qty">Product Quantity</th>
+                </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

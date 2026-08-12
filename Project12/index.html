@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+  <h1>📦 Product Inventory</h1>
+  <span id="header-count">0 products</span>
+</header>
+ 
+<div class="container">
+ 
+  <!-- Stats -->
+  <div class="stats">
+    <div class="stat-card">
+      <div class="label">Total Products</div>
+      <div class="value blue" id="s-total">0</div>
+    </div>
+    <div class="stat-card">
+      <div class="label">Total Value</div>
+      <div class="value green" id="s-value">$0.00</div>
+    </div>
+    <div class="stat-card">
+      <div class="label">Low Stock</div>
+      <div class="value amber" id="s-low">0</div>
+    </div>
+    <div class="stat-card">
+      <div class="label">Out of Stock</div>
+      <div class="value red" id="s-out">0</div>
+    </div>
+  </div>
+ 
+  <!-- Toolbar -->
+  <div class="toolbar">
+    <input type="text" id="search" placeholder="Search by name or SKU…">
+    <select id="filter-cat">
+      <option value="">All Categories</option>
+    </select>
+    <select id="filter-status">
+      <option value="">All Status</option>
+      <option value="ok">In Stock</option>
+      <option value="low">Low Stock</option>
+      <option value="out">Out of Stock</option>
+    </select>
+    <button class="btn btn-primary" onclick="openModal()">+ Add Product</button>
+  </div>
+ 
+  <!-- Table -->
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th onclick="sort('name')"   id="th-name">Name <span id="si-name"></span></th>
+          <th onclick="sort('category')" id="th-category">Category <span id="si-category"></span></th>
+          <th onclick="sort('sku')"    id="th-sku">SKU <span id="si-sku"></span></th>
+          <th onclick="sort('price')"  id="th-price">Price <span id="si-price"></span></th>
+          <th onclick="sort('qty')"    id="th-qty">Qty <span id="si-qty"></span></th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+ 
+</div>
+ 
+<!-- Add / Edit Modal -->
+<div class="overlay" id="modal-overlay">
+  <div class="modal">
+    <div class="modal-head">
+      <h2 id="modal-title">Add Product</h2>
+      <button class="modal-close" onclick="closeModal()">×</button>
+    </div>
+    <div class="modal-body">
+      <div class="field">
+        <label>Product Name *</label>
+        <input id="f-name" placeholder="e.g. Wireless Headphones">
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label>SKU *</label>
+          <input id="f-sku" placeholder="e.g. WH-001">
+        </div>
+        <div class="field">
+          <label>Category</label>
+          <input id="f-cat" placeholder="e.g. Electronics">
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label>Price ($) *</label>
+          <input id="f-price" type="number" min="0" step="0.01" placeholder="0.00">
+        </div>
+        <div class="field">
+          <label>Quantity *</label>
+          <input id="f-qty" type="number" min="0" step="1" placeholder="0">
+        </div>
+      </div>
+      <div class="field">
+        <label>Low Stock Threshold</label>
+        <input id="f-thresh" type="number" min="0" step="1" placeholder="5">
+      </div>
+    </div>
+    <div class="modal-foot">
+      <button class="btn" style="background:#f1f5f9;color:#555" onclick="closeModal()">Cancel</button>
+      <button class="btn btn-primary" onclick="saveProduct()">Save</button>
+    </div>
+  </div>
+</div>
+ 
+<div id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
